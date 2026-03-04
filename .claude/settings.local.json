@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C /Users/yoshiokatakeshiryou/uigen log --oneline -5)",
+      "mcp__playwright"
+    ]
+  }
+}
